@@ -1,0 +1,140 @@
+/* Paleta */
+:root {
+    --rose-quartz: #f9cbd6;
+    --blush: #f2afbc;
+    --red-wine: #9e182b;
+    --oat-milk: #f2e0d2;
+
+    --radius: 14px;
+    --shadow: 0 4px 14px rgba(0,0,0,0.12);
+    --font: "Poppins", sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font);
+}
+
+body {
+    background: var(--oat-milk);
+    padding: 40px 20px;
+    color: #3a3a3a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Titulos*/
+h1 {
+    text-align: center;
+    color: var(--red-wine);
+    margin-bottom: 40px;
+    font-size: 38px;
+    letter-spacing: 1.5px;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: var(--red-wine);
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Containers */
+#cadastro, 
+#pesquisa {
+    background: var(--rose-quartz);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    margin: 25px auto;
+    width: 850px;        
+    max-width: 90%;
+}
+
+/* Formularios */
+form label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+    color: #5a0c17;
+    font-size: 16px;
+}
+
+form input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 22px;
+    border-radius: var(--radius);
+    border: 2px solid var(--blush);
+    background: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: var(--red-wine);
+    outline: none;
+    box-shadow: 0 0 6px rgba(158, 24, 43, 0.25);
+}
+
+/*Botoes */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    background: var(--red-wine);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7f1223;
+}
+
+/* Inserir Arquivos */
+.label-file {
+    display: block;
+    background: var(--blush);
+    padding: 14px;
+    color: white;
+    font-weight: 600;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.label-file:hover {
+    background: var(--red-wine);
+}
+
+.label-file input {
+    display: none;
+}
+
+/* Resultado da pesquisa */
+#resultadoPesquisa {
+    margin-top: 25px;
+    background: var(--oat-milk);
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+#resultadoPesquisa img {
+    margin-top: 15px;
+    border-radius: var(--radius);
+    max-width: 240px;
+}
